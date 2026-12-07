@@ -153,7 +153,6 @@ const FormExtension = {
       window.voiceflow.chat.load({
         verify: { projectID: '678e2b0cc281e62ca5f3d6da' },
         url: 'https://general-runtime.voiceflow.com',
-        versionID: 'production',
         assistant: {
            extensions: [FormExtension],
            stylesheet: widgetStylesheet,
