@@ -26,16 +26,6 @@
     color: #323232;
 }
 
-.vfrc-launcher {
+.vfrc-launcher__label {
   color: #000000 !important;
-}
-
-._1bvgnii4::after {
-    content: "Lurer du på noe?"; /* Teksten må dessverre være omtrent like stor som den tidligere teksten */
-    color: #FFFFFF; /* Endret til hvit */
-    position: absolute;
-    display: block;
-    align-items: center;
-    justify-content: center;
-    transform: translateX(15%); /* Flytter teksten for å gjøre plass til ikonet, større prosent -> mer mot høyre */
 }
