@@ -151,12 +151,16 @@ const FormExtension = {
       var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
       v.onload = function() {
         window.voiceflow.chat.load({
-          verify: { projectID: '6b1db1043232c7d987ff166c' },
-          url: 'https://general-runtime.voiceflow.com',
-          voice: {
-            url: 'https://runtime-api.voiceflow.com'
-          }
-        });
-      }
+  verify: { projectID: '6b1db1043232c7d987ff166c' },
+  url: 'https://general-runtime.voiceflow.com',
+  assistant: {
+    stylesheet: widgetStylesheet,
+    banner: { description: widgetDescription },
+    inputPlaceholder: inputPlaceholder
+  },
+  voice: {
+    url: 'https://runtime-api.voiceflow.com'
+  }
+});
       v.src = 'https://cdn.voiceflow.com/widget-next/bundle.mjs'; v.type = 'text/javascript'; s.parentNode.insertBefore(v, s);
   })(document, 'script');
